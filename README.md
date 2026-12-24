@@ -6,7 +6,7 @@ Brookings, South Dakota, USA
 
 ## About This Website
 
-This is a professional academic portfolio website for Koshik Debanath, a PhD student in Computer Science and Graduate Research Assistant at South Dakota State University. The website presents research interests, publications, academic experience, software engineering background, and selected AI/ML systems.
+This is a professional academic portfolio website for Koshik Debanath, a PhD student in Computer Science and Graduate Research Assistant at South Dakota State University, and a researcher at Young Learners' Research Lab (YLRL). The website presents research interests, publications, academic experience, software engineering background, and selected AI/ML systems.
 
 ## Research Focus Areas
 
@@ -103,12 +103,61 @@ Conducting doctoral research in artificial intelligence and machine learning, wi
 
 ## Technical Skills
 
-**Programming Languages:** Python (Expert), C/C++, Java, JavaScript, SQL, MATLAB
+**Programming Languages:** Python (Expert), C/C++, Java, JavaScript, TypeScript, SQL, MATLAB
 **AI/ML Frameworks:** PyTorch, TensorFlow, Keras, Scikit-learn, LangChain, Transformers, OpenCV
 **AI/ML Expertise:** Explainable AI, Trustworthy AI, Generative AI, LLMs, RAG, Fine-tuning, NLP, Computer Vision, Multimodal AI, Scientific Machine Learning, Bayesian Methods, Data Mining
-**Tools & Platforms:** Git, Docker, FastAPI, Flask, Django, CI/CD, MLOps, Pinecone, MongoDB, MySQL, SQLite
+**Tools & Platforms:** Git, Docker, FastAPI, Flask, Django, React, CI/CD, MLOps, Pinecone, PostgreSQL, MongoDB, MySQL, SQLite
 
 ## Research Projects
+
+### **PaperToCode**
+
+Browser-based tool that converts research papers (PDF) into runnable Jupyter notebooks using generative AI.
+
+- **Tech Stack:** TypeScript, Gemini/OpenAI/Anthropic/Groq/Ollama APIs
+- **Links:** [GitHub](https://github.com/kowshik24/papertocode) | [Live App](https://papertocode.onrender.com/)
+
+### **FOMI**
+
+Frequency-Optimized Manifold Indexing: an experimental Python library for image vector similarity search and clustering.
+
+- **Tech Stack:** Python
+- **Links:** [GitHub](https://github.com/kowshik24/fomi)
+
+### **ConfigSync**
+
+Rust CLI that treats configuration as code, with versioning, diffing, and team-wide enforcement.
+
+- **Tech Stack:** Rust, Git, age encryption
+- **Links:** [GitHub](https://github.com/kowshik24/configsync)
+
+### **Atomic Sync**
+
+Real-time, end-to-end encrypted Obsidian sync plugin built on Supabase.
+
+- **Tech Stack:** TypeScript, Supabase, Yjs
+- **Links:** [GitHub](https://github.com/kowshik24/atomic-sync)
+
+### **Loom Clone**
+
+Chrome extension for screen and camera recording that uploads videos directly to Google Drive.
+
+- **Tech Stack:** JavaScript, Chrome Extension Manifest V3, Google Drive API
+- **Links:** [GitHub](https://github.com/kowshik24/loom-clone)
+
+### **Loom Local**
+
+Open-source, local-first Loom alternative for screen recording, packaged as a Chrome extension.
+
+- **Tech Stack:** TypeScript, Chrome Extension Manifest V3
+- **Links:** [GitHub](https://github.com/kowshik24/loom)
+
+### **HomeOps**
+
+iOS "digital glovebox" for managing home information such as product warranties and receipts.
+
+- **Tech Stack:** Swift, SwiftUI, SwiftData
+- **Links:** [GitHub](https://github.com/kowshik24/HomeOps)
 
 ### **AI Investment Committee for Binance**
 
@@ -171,7 +220,7 @@ Web application to generate image captions using the Google Gemini Pro Vision AP
 Implemented and compared multiple time-series models to predict product prices.
 
 - **Tech Stack:** ARIMA, SARIMAX, LSTM, GRU, XGBoost, Prophet
-- **Links:** [GitHub](https://github.com/kowshik24/Time-Series-Analysis)
+- **Links:** [GitHub](https://github.com/kowshik24/Market-Price-Prediction)
 
 ### **Movie Recommendation**
 
@@ -293,31 +342,24 @@ A free, private screen and camera recorder for Google Chrome. Records the screen
   - Key topics: embedding spaces, semantic search, Q&A systems using Google's Vertex AI
   - [View Certificate](https://learn.deeplearning.ai/accomplishments/d7737c7e-dd47-41fb-b1d6-5ae635201560)
 
-## Website Features
+## Website Structure
 
-This researcher profile website includes:
+The site is plain static HTML, styled with the [al-folio](https://github.com/alshedivat/al-folio) theme (MIT License).
 
-- **Professional Design**: Clean, academic aesthetic suitable for research institutions
-- **Publication Showcase**: Detailed display of research papers with figures, abstracts, and artifacts
-- **Research Areas**: Clear presentation of expertise domains
-- **Professional Timeline**: Academic, research, and industry experience presentation
-- **Interactive Elements**: Hover effects, smooth animations, and responsive design
-- **Mobile-Friendly**: Responsive interface for all devices
-- **Modern UI**: Professional styling with smooth transitions
+- `index.html`: about page and news
+- `publications/`, `projects/`, `paper-summaries/`, `cv/`: one folder per page; each project has its own page under `projects/`
+- `assets/css/main.css`: theme styles; `assets/css/custom.css`: site-specific additions
+- `assets/js/search-data.js`: entries for the search box (Ctrl/Cmd + K)
 
-## Technology Stack
+## Running Locally
 
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Styling**: Custom CSS with CSS Variables and Flexbox/Grid
-- **Icons**: Bootstrap Icons
-- **Framework**: Bootstrap 5 for responsive design
-- **Animations**: CSS transitions and JavaScript interactions
+There is no build step. Links start at the site root, so serve the folder instead of opening the files directly:
 
-## Getting Started
+```bash
+python3 -m http.server 8000
+```
 
-1. Clone the repository
-2. Open `index.html` in a web browser
-3. The website is fully static and can be hosted on any web server
+Then open http://localhost:8000.
 
 ## Contact
 
@@ -327,6 +369,8 @@ For research collaborations, academic inquiries, or professional opportunities:
 - **LinkedIn**: [kowshik24](https://linkedin.com/in/kowshik24)
 - **GitHub**: [kowshik24](https://github.com/kowshik24)
 - **Google Scholar**: [Koshik Debanath](https://scholar.google.com/citations?user=U6CRjb8AAAAJ&hl=en)
+- **Kaggle**: [kowshikdebnath](https://www.kaggle.com/kowshikdebnath)
+- **X**: [DebKowshik](https://x.com/DebKowshik)
 - **Location**: Brookings, South Dakota, USA
 
 ---

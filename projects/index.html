@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Projects | Koshik Debanath</title>
+    <meta name="author" content="Koshik Debanath">
+    <meta name="description" content="Projects by Koshik Debanath: research software, applied AI systems, and open-source developer tools.">
+    <meta property="og:title" content="Projects | Koshik Debanath">
+    <meta property="og:description" content="Projects by Koshik Debanath: research software, applied AI systems, and open-source developer tools.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://koshikdebanath.me/projects/">
+    <meta property="og:site_name" content="Koshik Debanath">
+    <meta property="og:image" content="https://koshikdebanath.me/assets/img/koshik-debanath.png">
+    <meta property="og:image:alt" content="Portrait of Koshik Debanath">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Projects | Koshik Debanath">
+    <meta name="twitter:description" content="Projects by Koshik Debanath: research software, applied AI systems, and open-source developer tools.">
+    <meta name="twitter:image" content="https://koshikdebanath.me/assets/img/koshik-debanath.png">
+    <link rel="canonical" href="https://koshikdebanath.me/projects/">
+    <link rel="shortcut icon" href="/assets/img/icon.png">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/css/academicons.min.css">
+    <link rel="stylesheet" href="/assets/css/scholar-icons.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap">
+    <link rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css" media="" id="highlight_theme_light">
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+    <script src="/assets/js/theme.js"></script>
+    <link rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css" media="none" id="highlight_theme_dark">
+    <script>
+      initTheme();
+    </script>
+  </head>
+  <body class="fixed-top-nav">
+    <header>
+      <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+        <div class="container">
+        <a class="navbar-brand title font-weight-lighter" href="/">Koshik Debanath</a>
+        <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span>
+        </button>
+        <div class="collapse navbar-collapse text-right" id="navbarNav">
+          <ul class="navbar-nav ml-auto flex-nowrap">
+            <li class="nav-item"><a class="nav-link" href="/">about</a></li>
+            <li class="nav-item"><a class="nav-link" href="/publications/">publications</a></li>
+            <li class="nav-item active"><a class="nav-link" href="/projects/">projects <span class="sr-only">(current)</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="/paper-summaries/">Paper Summaries</a></li>
+            <li class="nav-item"><a class="nav-link" href="/cv/">cv</a></li>
+            <li class="nav-item"><button id="search-toggle" title="Search" onclick="openSearchModal()"><span class="nav-link">ctrl k <i class="ti ti-search"></i></span></button></li>
+            <li class="toggle-container"><button id="light-toggle" title="Change theme"><i class="ti ti-sun-moon" id="light-toggle-system"></i> <i class="ti ti-moon-filled" id="light-toggle-dark"></i> <i class="ti ti-sun-filled" id="light-toggle-light"></i></button></li>
+          </ul>
+        </div>
+        </div>
+      </nav>
+      <progress id="progress" value="0"><div class="progress-container"><span class="progress-bar"></span></div></progress>
+    </header>
+
+    <div class="container mt-5" role="main">
+      <div class="post">
+        <header class="post-header">
+          <h1 class="post-title">projects</h1>
+          <p class="post-description">Research software, applied AI systems, and open-source developer tools.</p>
+        </header>
+        <article>
+          <div class="projects">
+            <a id="ai-research" href="#ai-research"><h2 class="category">AI &amp; Research</h2></a>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-5">
+              <div class="col">
+                <a href="/projects/papertocode/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/papertocode.png" class="card-img-top project-logo" width="100%" height="auto" alt="PaperToCode" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">PaperToCode</h2>
+                      <p class="card-text">Browser-based tool that converts research papers (PDF) into runnable Jupyter notebooks using generative AI.</p>
+                      <p class="card-tech">TypeScript · LLM APIs</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/fomi/">
+                  <div class="card h-100 hoverable">
+                    <div class="card-img-top project-icon" aria-hidden="true"><i class="fa-solid fa-wave-square"></i></div>
+                    <div class="card-body">
+                      <h2 class="card-title">FOMI</h2>
+                      <p class="card-text">Frequency-Optimized Manifold Indexing: an experimental Python library for image vector similarity search and clustering.</p>
+                      <p class="card-tech">Python</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/synthdetect/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/synthdetect.jpg" class="card-img-top" width="100%" height="auto" alt="SynthDetect Ultra: AI Image Forensics" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">SynthDetect Ultra: AI Image Forensics</h2>
+                      <p class="card-text">Advanced forensic tool to distinguish authentic photographs from AI-generated images (GANs, Diffusion). Uses explainable, physics-inspired and statistical features to detect synthetic "fingerprints" invisible to the naked eye.</p>
+                      <p class="card-tech">Python · Streamlit</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/binance_agent/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/binance.png" class="card-img-top" width="100%" height="auto" alt="AI Investment Committee for Binance" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">AI Investment Committee for Binance</h2>
+                      <p class="card-text">Multi-agent AI system with specialized agents for cryptocurrency investment recommendations.</p>
+                      <p class="card-tech">Python · OpenAI/Gemini API · Binance API</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/ai_vs_human_detector/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/ai-vs-human.png" class="card-img-top" width="100%" height="auto" alt="AI vs Human Text Detector" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">AI vs Human Text Detector</h2>
+                      <p class="card-text">Interactive web application to classify human-written vs AI-generated text.</p>
+                      <p class="card-tech">Flask · scikit-learn · Python</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/datascience_pilot/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/data-science-pilot.png" class="card-img-top" width="100%" height="auto" alt="DataSciencePilot (RAG System)" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">DataSciencePilot (RAG System)</h2>
+                      <p class="card-text">Chat-based interface for querying custom PDFs using Pinecone and LLaMA-2.</p>
+                      <p class="card-tech">LangChain · Transformers · LLaMA-2</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/stock_forecasting/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/stock.png" class="card-img-top" width="100%" height="auto" alt="Stock Price Forecasting" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Stock Price Forecasting</h2>
+                      <p class="card-text">LSTM models for stock price prediction in Bangladeshi and global markets.</p>
+                      <p class="card-tech">Python · TensorFlow · Keras</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/pinecone_integration_suite/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/pineconeutils.png" class="card-img-top" width="100%" height="auto" alt="Pinecone Integration Suite" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Pinecone Integration Suite</h2>
+                      <p class="card-text">Authored and published two Python libraries to simplify data handling for RAG systems.</p>
+                      <p class="card-tech">Pinecone · Cohere · OpenAI</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/attention_visualization/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/attention.jpg" class="card-img-top" width="100%" height="auto" alt="Attention Visualization Tool" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Attention Visualization Tool</h2>
+                      <p class="card-text">Interactive tool to visualize attention mechanisms between sentences using various attention types and vector similarity measures.</p>
+                      <p class="card-tech">JavaScript</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/convolution_visualizer/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/convolution.jpg" class="card-img-top" width="100%" height="auto" alt="Interactive Convolution Visualizer" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Interactive Convolution Visualizer</h2>
+                      <p class="card-text">An interactive web-based tool to visualize and understand convolution operations in deep learning and image processing.</p>
+                      <p class="card-tech">JavaScript</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/cvanalyzer_pro/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/cvanalyzerpro.png" class="card-img-top" width="100%" height="auto" alt="CVAnalyzerPro" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">CVAnalyzerPro</h2>
+                      <p class="card-text">AI tool for automatically scoring candidate CVs against job requirements.</p>
+                      <p class="card-tech">OpenAI API · Gemini API · Streamlit</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/uber_ride_prediction/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/uber-ride-prediction.png" class="card-img-top" width="100%" height="auto" alt="UberRidePrediction" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">UberRidePrediction</h2>
+                      <p class="card-text">XGBoost model packaged as Python module for Uber fare prediction.</p>
+                      <p class="card-tech">Scikit-learn · XGBoost · CI/CD</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/caption_craft/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/captioncraft.png" class="card-img-top" width="100%" height="auto" alt="CaptionCraft" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">CaptionCraft</h2>
+                      <p class="card-text">Web application to generate image captions using the Google Gemini Pro Vision API.</p>
+                      <p class="card-tech">Gemini · Streamlit · Python</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/market_price_prediction/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/price.png" class="card-img-top" width="100%" height="auto" alt="Market Price Prediction" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Market Price Prediction</h2>
+                      <p class="card-text">Implemented and compared multiple time-series models to predict product prices.</p>
+                      <p class="card-tech">ARIMA · SARIMAX · LSTM</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/movie_recommendation/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/recommendatio.jpg" class="card-img-top" width="100%" height="auto" alt="Movie Recommendation" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Movie Recommendation</h2>
+                      <p class="card-text">Implemented a KNN model using cosine similarity to recommend movies based on user input.</p>
+                      <p class="card-tech">Scikit-learn · Pandas · Flask</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/potato_disease_classification/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/potato.jpeg" class="card-img-top" width="100%" height="auto" alt="Potato Disease Classification" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Potato Disease Classification</h2>
+                      <p class="card-text">Built a CNN model achieving near-100% accuracy in classifying potato diseases from images.</p>
+                      <p class="card-tech">TensorFlow · Keras · CNN</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/diabetes_prediction/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/diabetes-background.jpg" class="card-img-top" width="100%" height="auto" alt="Diabetes Prediction" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Diabetes Prediction</h2>
+                      <p class="card-text">Constructed an Artificial Neural Network with PyTorch to predict patient diabetes status.</p>
+                      <p class="card-tech">PyTorch · Flask · Gunicorn</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <a id="developer-tools-apps" href="#developer-tools-apps"><h2 class="category">Developer Tools &amp; Apps</h2></a>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-5">
+              <div class="col">
+                <a href="/projects/ai_companion_plugin/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/obsidian.jpg" class="card-img-top" width="100%" height="auto" alt="Obsidian AI Assistant Plugin" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Obsidian AI Assistant Plugin</h2>
+                      <p class="card-text">A TypeScript-based Obsidian community plugin integrating OpenAI APIs for context-aware assistance with multi-file context, history, and streaming responses.</p>
+                      <p class="card-tech">TypeScript · Obsidian · OpenAI</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/freerec/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/freerec-card.jpg" class="card-img-top" width="100%" height="auto" alt="FreeRec" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">FreeRec</h2>
+                      <p class="card-text">A free, private screen and camera recorder for Google Chrome. Records the screen, a window or a tab with a camera bubble, background effects and filters, presents on a built-in canvas, or takes screenshots. Everything is saved straight to a local folder: no account, no subscription, no upload.</p>
+                      <p class="card-tech">JavaScript · Chrome Extension · MediaPipe</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/pixelcontext/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/pixelcontext.jpg" class="card-img-top" width="100%" height="auto" alt="PixelContext" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">PixelContext</h2>
+                      <p class="card-text">Capture UI context from any webpage and export production-quality, AI-ready Markdown prompts. Built for engineers, designers, and product teams who need fast, structured UI feedback.</p>
+                      <p class="card-tech">Chrome Extension</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/configsync/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/configsync.png" class="card-img-top project-logo" width="100%" height="auto" alt="ConfigSync" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">ConfigSync</h2>
+                      <p class="card-text">Rust CLI that treats configuration as code, with versioning, diffing, and team-wide enforcement.</p>
+                      <p class="card-tech">Rust · Git · age encryption</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/atomic_sync/">
+                  <div class="card h-100 hoverable">
+                    <div class="card-img-top project-icon" aria-hidden="true"><i class="fa-solid fa-arrows-rotate"></i></div>
+                    <div class="card-body">
+                      <h2 class="card-title">Atomic Sync</h2>
+                      <p class="card-text">Real-time, end-to-end encrypted Obsidian sync plugin built on Supabase.</p>
+                      <p class="card-tech">TypeScript · Supabase · Yjs</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/loom_local/">
+                  <div class="card h-100 hoverable">
+                    <img src="/assets/img/projects/loom-local.png" class="card-img-top project-logo" width="100%" height="auto" alt="Loom Local" loading="lazy">
+                    <div class="card-body">
+                      <h2 class="card-title">Loom Local</h2>
+                      <p class="card-text">Open-source, local-first Loom alternative for screen recording, packaged as a Chrome extension.</p>
+                      <p class="card-tech">TypeScript · Chrome Extension</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/loom_clone/">
+                  <div class="card h-100 hoverable">
+                    <div class="card-img-top project-icon" aria-hidden="true"><i class="fa-solid fa-video"></i></div>
+                    <div class="card-body">
+                      <h2 class="card-title">Loom Clone</h2>
+                      <p class="card-text">Chrome extension for screen and camera recording that uploads videos directly to Google Drive.</p>
+                      <p class="card-tech">JavaScript · Chrome Extension · Google Drive API</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col">
+                <a href="/projects/homeops/">
+                  <div class="card h-100 hoverable">
+                    <div class="card-img-top project-icon" aria-hidden="true"><i class="fa-solid fa-house"></i></div>
+                    <div class="card-body">
+                      <h2 class="card-title">HomeOps</h2>
+                      <p class="card-text">iOS "digital glovebox" for managing home information such as product warranties and receipts.</p>
+                      <p class="card-tech">Swift · SwiftUI · SwiftData</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <footer class="fixed-bottom" role="contentinfo">
+      <div class="container mt-0">
+        © Copyright 2026 Koshik Debanath. Styled with the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" rel="external nofollow noopener" target="_blank">GitHub Pages</a>.
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script src="/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+    <script defer src="/assets/js/zoom.js"></script>
+    <script src="/assets/js/no_defer.js"></script>
+    <script defer src="/assets/js/common.js"></script>
+    <script defer src="/assets/js/progress-bar.js"></script>
+    <script src="/assets/js/vanilla-back-to-top.min.js"></script>
+    <script>
+      addBackToTop();
+    </script>
+    <script type="module" src="/assets/js/search/ninja-keys.min.js"></script>
+    <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+    <script src="/assets/js/search-setup.js"></script>
+    <script src="/assets/js/search-data.js"></script>
+    <script src="/assets/js/shortcut-key.js"></script>
+  </body>
+</html>
